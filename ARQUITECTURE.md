@@ -1,6 +1,6 @@
 # AIS — Technical architecture
 
-Status: design specification; identifiers below are proposed contracts, not existing code. README.md defines scope; ROADMAP.md defines implementation order.
+Status: normative design specification. Core contracts are implemented at the stabilized pre-1.0 API; concrete external controller integration remains gated on the actual controller API. README.md defines scope; ROADMAP.md defines implementation order.
 
 ## 1. Dependency structure
 Host game → public AIS API; optional modules → core; editor → runtime metadata; controller bridge → AIS contract + actual external controller API. Core never imports optional modules, editor classes or the external controller. A scene-scoped InteractionWorld may supply shared services; independent worlds must not share mutable state. Standalone components can use explicitly supplied services without an autoload.
@@ -8,7 +8,7 @@ Host game → public AIS API; optional modules → core; editor → runtime meta
 ```
 addons/advanced_interaction_system/
   plugin.cfg, plugin.gd
-  core/{components,definitions,context,detection,selection,conditions,execution,effects,sessions,concurrency,ownership,persistence,validation,events,interfaces}/
+  core/{types,components,definitions,context,detection,selection,conditions,execution,effects,sessions,concurrency,ownership,persistence,validation,events,interfaces}/
   modules/{input,presentation,highlighting,audio,physics,mechanical,cooperative,networking,controller_integration}/
   editor/{inspectors,gizmos,docks,tools,validation}/
   assets/  # no animation assets
@@ -50,12 +50,12 @@ An interactable may expose actions directly or through multiple points. A point 
 
 IDs: persistent object IDs supplied by host, local point/binding IDs stable within object, session/request IDs unique within world. Runtime instance IDs may be used for ephemeral lookup only. No external database required. Godot Resources hold definitions; dictionaries with primitive values hold serialized state.
 
-## 4. Public API contracts (proposed)
+## 4. Public API contracts
 Use structured return objects rather than ambiguous booleans. Document argument types, error codes and signal ordering when implementing.
 - Interactor: `query_candidates()`, `get_selected_target()`, `query_actions(target)`, `request_interaction(binding, target, payload)`, `update_interaction(session_id, input)`, `release_interaction(session_id)`, `cancel_interaction(session_id, reason)`, `suspend_interaction(session_id)`, `resume_interaction(session_id)`, `set_enabled(value)`.
 - Interactable: `register_binding(binding)`, `remove_binding(id)`, `set_binding_enabled(id, enabled)`, `get_available_actions(context)`, `set_enabled(value)`.
 - Services: `validate_request(context, policy)`, `try_acquire(scope, owner)`, `reserve(scope, owner, timeout)`, `release(token)`, `serialize_state()`, `restore_state(data, resolver)`.
-- Signals: candidates_changed, target_changed, actions_changed, interaction_requested, interaction_started, progress_changed, stage_changed, interaction_suspended, interaction_resumed, interaction_completed, interaction_failed, interaction_cancelled, interaction_finished. Terminal-specific signal precedes finished; state and cleanup committed before terminal notification. No terminal signal twice. Query APIs return snapshots, not mutable internal collections.
+- Signals and their payloads are specified in `docs/contracts/signal-payloads.md`. Terminal-specific signal precedes finished; state and cleanup are committed before terminal notification. No terminal signal fires twice. Query APIs return snapshots, not mutable internal collections.
 - Manual requests bypass discovery only; explicit authorized bypass policy names any other skipped checks. Authority, identity and cleanup cannot be bypassed.
 
 ## 5. Detection and selection
@@ -85,6 +85,8 @@ Example: door action requests alignment and semantic `open_door` intent → brid
 
 ## 9. Concurrency and authority
 Policies: shared, exclusive action, exclusive point, exclusive object, limited capacity, cooperative, custom. Hierarchical conflict checks must account for object-wide vs point/action locks. Channels are arbitrary IDs, not hardcoded hands. Acquire all required resources atomically in stable order or release partial acquisitions. Reservation expiry, promotion and release are explicit and idempotent. Cooperative sessions require participant quorum, readiness, timeout and participant-loss policy. Priority interruption is opt-in; never interrupt irreversible commit. Authority interface validates requests before state mutation; local authority default. Later server validates identity, range, conditions, ownership and effects; clients submit intents, not trusted results. Replication uses stable IDs, sequence numbers and deduplication; disconnect cleans reservations and sessions. Transport is optional.
+
+The optional networking adapter is server-side and transport-neutral. A transport endpoint passes its authenticated peer ID with an intent containing stable interactor/object/binding IDs, a monotonic per-peer sequence and a safe primitive payload. The server resolves IDs in its scoped world and runs the ordinary instant executor with server authority validation before effects. Duplicate sequences replay the cached structured result; unknown or stale sequences are rejected. Each connection receives a fresh request-ID generation so a reconnect cannot collide with an executor's earlier idempotency cache. Disconnect removes the peer mapping, cached responses and active sessions for its interactor. The adapter does not provide a transport or replicate arbitrary scene state; projects remain responsible for peer authentication and transport RPC configuration.
 
 ## 10. Persistence schema
 ```

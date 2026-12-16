@@ -13,11 +13,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 00.01 Pin Godot version after checking host compatibility.
-- [ ] 00.02 Establish folder layout and naming.
-- [ ] 00.03 Configure headless test runner and baseline CI.
-- [ ] 00.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 00.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 00.01 Pin Godot version after checking host compatibility.
+- [x] 00.02 Establish folder layout and naming.
+- [x] 00.03 Configure headless test runner and baseline CI.
+- [x] 00.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 00.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Clean project imports; runner reports deliberate failure with nonzero exit.
 
@@ -26,11 +26,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 01.01 Define dependency graph.
-- [ ] 01.02 Specify public interfaces and error codes.
-- [ ] 01.03 Establish API version policy.
-- [ ] 01.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 01.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 01.01 Define dependency graph.
+- [x] 01.02 Specify public interfaces and error codes.
+- [x] 01.03 Establish API version policy.
+- [x] 01.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 01.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Dependency audit shows no optional or host imports in core.
 
@@ -39,11 +39,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 02.01 Implement IDs, enums, structured results and typed payloads.
-- [ ] 02.02 Validate malformed data.
-- [ ] 02.03 Document signal payloads.
-- [ ] 02.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 02.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 02.01 Implement IDs, enums, structured results and typed payloads.
+- [x] 02.02 Validate malformed data.
+- [x] 02.03 Document signal payloads.
+- [x] 02.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 02.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Invalid values rejected; IDs and results round-trip.
 
@@ -52,11 +52,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 03.01 Implement action and binding Resources.
-- [ ] 03.02 Validate defaults and unique local IDs.
-- [ ] 03.03 Separate runtime state.
-- [ ] 03.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 03.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 03.01 Implement action and binding Resources.
+- [x] 03.02 Validate defaults and unique local IDs.
+- [x] 03.03 Separate runtime state.
+- [x] 03.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 03.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Two objects sharing a definition never share mutable progress.
 
@@ -65,11 +65,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 04.01 Build context factory and reference validation.
-- [ ] 04.02 Snapshot request payload.
-- [ ] 04.03 Define capability queries.
-- [ ] 04.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 04.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 04.01 Build context factory and reference validation.
+- [x] 04.02 Snapshot request payload.
+- [x] 04.03 Define capability queries.
+- [x] 04.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 04.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Freed participants and malformed requests fail safely.
 
@@ -78,11 +78,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 05.01 Register bindings.
-- [ ] 05.02 Implement enable/disable and dynamic action changes.
-- [ ] 05.03 Emit change notifications.
-- [ ] 05.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 05.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 05.01 Register bindings.
+- [x] 05.02 Implement enable/disable and dynamic action changes.
+- [x] 05.03 Emit change notifications.
+- [x] 05.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 05.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Adding/removing bindings updates queries without stale references.
 
@@ -91,11 +91,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 06.01 Implement point markers and local overrides.
-- [ ] 06.02 Resolve collider proxies.
-- [ ] 06.03 Deduplicate hits.
-- [ ] 06.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 06.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 06.01 Implement point markers and local overrides.
+- [x] 06.02 Resolve collider proxies.
+- [x] 06.03 Deduplicate hits.
+- [x] 06.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 06.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Multi-door fixture resolves correct point despite multiple colliders.
 
@@ -104,11 +104,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 07.01 Implement public request/query facade.
-- [ ] 07.02 Configure origins, tags and channels.
-- [ ] 07.03 Handle disable and exit.
-- [ ] 07.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 07.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 07.01 Implement public request/query facade.
+- [x] 07.02 Configure origins, tags and channels.
+- [x] 07.03 Handle disable and exit.
+- [x] 07.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 07.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Non-character entity works without camera or input.
 
@@ -117,11 +117,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 08.01 Implement optional scoped registry and explicit service injection.
-- [ ] 08.02 Handle registration lifecycle.
-- [ ] 08.03 Isolate worlds.
-- [ ] 08.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 08.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 08.01 Implement optional scoped registry and explicit service injection.
+- [x] 08.02 Handle registration lifecycle.
+- [x] 08.03 Isolate worlds.
+- [x] 08.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 08.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Two worlds cannot see or mutate each other's state.
 
@@ -130,11 +130,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 09.01 Define candidate snapshots and detector interface.
-- [ ] 09.02 Implement update scheduling and filtering.
-- [ ] 09.03 Validate origin.
-- [ ] 09.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 09.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 09.01 Define candidate snapshots and detector interface.
+- [x] 09.02 Implement update scheduling and filtering.
+- [x] 09.03 Validate origin.
+- [x] 09.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 09.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Custom detector works without core edits; no global scans.
 
@@ -143,11 +143,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 10.01 Implement ray/shape/proximity.
-- [ ] 10.02 Implement cone/cursor/manual.
-- [ ] 10.03 Compose and deduplicate with LOS checks.
-- [ ] 10.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 10.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 10.01 Implement ray/shape/proximity.
+- [x] 10.02 Implement cone/cursor/manual.
+- [x] 10.03 Compose and deduplicate with LOS checks.
+- [x] 10.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 10.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Physics fixtures cover obstacles, masks, range and missing camera.
 
@@ -156,11 +156,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 11.01 Implement normalized weighted score.
-- [ ] 11.02 Deterministic ties and hysteresis.
-- [ ] 11.03 Manual cycling and target locking.
-- [ ] 11.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 11.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 11.01 Implement normalized weighted score.
+- [x] 11.02 Deterministic ties and hysteresis.
+- [x] 11.03 Manual cycling and target locking.
+- [x] 11.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 11.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Equal scores stable; small changes do not flicker; active target locked.
 
@@ -169,11 +169,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 12.01 Implement pure condition interface.
-- [ ] 12.02 Nested boolean groups.
-- [ ] 12.03 Structured failures and cache policy.
-- [ ] 12.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 12.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 12.01 Implement pure condition interface.
+- [x] 12.02 Nested boolean groups.
+- [x] 12.03 Structured failures and cache policy.
+- [x] 12.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 12.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Truth tables pass; previews cause no state changes.
 
@@ -182,11 +182,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 13.01 Implement range/LOS/enabled.
-- [ ] 13.02 Tags/capabilities/permissions.
-- [ ] 13.03 Cooldown/use/ownership queries.
-- [ ] 13.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 13.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 13.01 Implement range/LOS/enabled.
+- [x] 13.02 Tags/capabilities/permissions.
+- [x] 13.03 Cooldown/use/ownership queries.
+- [x] 13.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 13.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Fresh validation rejects stale candidate state.
 
@@ -195,11 +195,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 14.01 Define modes and effect interfaces.
-- [ ] 14.02 Define authority and cost hooks.
-- [ ] 14.03 Specify commit and compensation semantics.
-- [ ] 14.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 14.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 14.01 Define modes and effect interfaces.
+- [x] 14.02 Define authority and cost hooks.
+- [x] 14.03 Specify commit and compensation semantics.
+- [x] 14.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 14.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Fake mode and effect integrate without host dependency.
 
@@ -208,11 +208,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 15.01 Implement explicit transitions and terminal guard.
-- [ ] 15.02 Add clock/timeouts and cleanup.
-- [ ] 15.03 Queue or reject reentrant requests.
-- [ ] 15.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 15.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 15.01 Implement explicit transitions and terminal guard.
+- [x] 15.02 Add clock/timeouts and cleanup.
+- [x] 15.03 Queue or reject reentrant requests.
+- [x] 15.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 15.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Transition matrix tested; each terminal path emits once and cleans up.
 
@@ -221,11 +221,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 16.01 Implement immediate execution.
-- [ ] 16.02 Validate before commit.
-- [ ] 16.03 Guard duplicate requests.
-- [ ] 16.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 16.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 16.01 Implement immediate execution.
+- [x] 16.02 Validate before commit.
+- [x] 16.03 Guard duplicate requests.
+- [x] 16.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 16.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** One accepted action commits once; rejection commits nothing.
 
@@ -234,11 +234,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 17.01 Implement press/release and elapsed progress.
-- [ ] 17.02 Count valid edges.
-- [ ] 17.03 Implement reset/retain/decay policies.
-- [ ] 17.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 17.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 17.01 Implement press/release and elapsed progress.
+- [x] 17.02 Count valid edges.
+- [x] 17.03 Implement reset/retain/decay policies.
+- [x] 17.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 17.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Pause and cancellation behavior match configuration; no duplicate count.
 
@@ -247,11 +247,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 18.01 Implement typed updates and bounds.
-- [ ] 18.02 Handle release and explicit completion.
-- [ ] 18.03 Validate invalid input.
-- [ ] 18.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 18.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 18.01 Implement typed updates and bounds.
+- [x] 18.02 Handle release and explicit completion.
+- [x] 18.03 Validate invalid input.
+- [x] 18.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 18.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Continuous action stops on deletion or cancellation.
 
@@ -260,11 +260,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 19.01 Implement asynchronous operation tracking.
-- [ ] 19.02 Correlate IDs before dispatch.
-- [ ] 19.03 Enforce timeouts and ignore stale callbacks.
-- [ ] 19.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 19.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 19.01 Implement asynchronous operation tracking.
+- [x] 19.02 Correlate IDs before dispatch.
+- [x] 19.03 Enforce timeouts and ignore stale callbacks.
+- [x] 19.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 19.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Synchronous, delayed and duplicate callbacks tested.
 
@@ -273,11 +273,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 20.01 Implement stage definitions and transitions.
-- [ ] 20.02 Stage-local state and validation.
-- [ ] 20.03 Propagate failure.
-- [ ] 20.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 20.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 20.01 Implement stage definitions and transitions.
+- [x] 20.02 Stage-local state and validation.
+- [x] 20.03 Propagate failure.
+- [x] 20.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 20.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Stage order deterministic; failed stage prevents later effects.
 
@@ -286,11 +286,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 21.01 Implement composable effects.
-- [ ] 21.02 Host cost reservation/commit/release.
-- [ ] 21.03 Guard recursion and document partial failure.
-- [ ] 21.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 21.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 21.01 Implement composable effects.
+- [x] 21.02 Host cost reservation/commit/release.
+- [x] 21.03 Guard recursion and document partial failure.
+- [x] 21.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 21.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Cycle rejected; irreversible effects never falsely reported rolled back.
 
@@ -299,11 +299,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 22.01 Implement policies for release/range/LOS/disable.
-- [ ] 22.02 Suspend/resume clocks.
-- [ ] 22.03 Define commit interruption behavior.
-- [ ] 22.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 22.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 22.01 Implement policies for release/range/LOS/disable.
+- [x] 22.02 Suspend/resume clocks.
+- [x] 22.03 Define commit interruption behavior.
+- [x] 22.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 22.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** All interruption paths terminate or resume predictably.
 
@@ -312,11 +312,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 23.01 Implement arbitrary channel IDs.
-- [ ] 23.02 Conflict and release rules.
-- [ ] 23.03 Expose availability queries.
-- [ ] 23.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 23.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 23.01 Implement arbitrary channel IDs.
+- [x] 23.02 Conflict and release rules.
+- [x] 23.03 Expose availability queries.
+- [x] 23.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 23.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Independent channels coexist; overlapping channels conflict.
 
@@ -325,11 +325,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 24.01 Implement shared/exclusive action/point/object and capacity policies.
-- [ ] 24.02 Atomic acquisition.
-- [ ] 24.03 Custom policy contract.
-- [ ] 24.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 24.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 24.01 Implement shared/exclusive action/point/object and capacity policies.
+- [x] 24.02 Atomic acquisition.
+- [x] 24.03 Custom policy contract.
+- [x] 24.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 24.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Hierarchical conflicts and partial acquisition rollback tested.
 
@@ -338,11 +338,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 25.01 Implement expiry and promotion.
-- [ ] 25.02 Priority interruption policy.
-- [ ] 25.03 Cleanup on participant loss.
-- [ ] 25.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 25.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 25.01 Implement expiry and promotion.
+- [x] 25.02 Priority interruption policy.
+- [x] 25.03 Cleanup on participant loss.
+- [x] 25.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 25.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Expired reservation cannot be promoted; no leaked tokens.
 
@@ -351,11 +351,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 26.01 Implement per-binding runtime counters.
-- [ ] 26.02 Declared clock policy.
-- [ ] 26.03 Commit only on configured outcome.
-- [ ] 26.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 26.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 26.01 Implement per-binding runtime counters.
+- [x] 26.02 Declared clock policy.
+- [x] 26.03 Commit only on configured outcome.
+- [x] 26.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 26.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Shared definitions unaffected; failed requests do not consume by default.
 
@@ -364,11 +364,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 27.01 Implement schema version and stable resolver.
-- [ ] 27.02 Validate/migrate records.
-- [ ] 27.03 Opt-in resumable sessions with fresh tokens.
-- [ ] 27.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 27.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 27.01 Implement schema version and stable resolver.
+- [x] 27.02 Validate/migrate records.
+- [x] 27.03 Opt-in resumable sessions with fresh tokens.
+- [x] 27.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 27.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Round-trip, unknown IDs, corrupt data and no replay tested.
 
@@ -377,11 +377,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 28.01 Define controller bridge and generic operation contracts.
-- [ ] 28.02 Implement fake bridge.
-- [ ] 28.03 Document semantic intent and scoped restrictions.
-- [ ] 28.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 28.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 28.01 Define controller bridge and generic operation contracts.
+- [x] 28.02 Implement fake bridge.
+- [x] 28.03 Document semantic intent and scoped restrictions.
+- [x] 28.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 28.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** No animation or movement code; missing/late/failed bridge handled.
 
@@ -390,11 +390,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 29.01 Exercise full lifecycle with real scenes.
-- [ ] 29.02 Test deletion/reentrancy/concurrency.
-- [ ] 29.03 Audit dependency and export boundaries.
-- [ ] 29.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 29.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 29.01 Exercise full lifecycle with real scenes.
+- [x] 29.02 Test deletion/reentrancy/concurrency.
+- [x] 29.03 Audit dependency and export boundaries.
+- [x] 29.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 29.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Core independently usable; all core tests pass.
 
@@ -403,11 +403,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 30.01 Map configurable host input actions.
-- [ ] 30.02 Forward edges and values.
-- [ ] 30.03 Support disabling and multiple interactors.
-- [ ] 30.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 30.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 30.01 Map configurable host input actions.
+- [x] 30.02 Forward edges and values.
+- [x] 30.03 Support disabling and multiple interactors.
+- [x] 30.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 30.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** No mandatory InputMap mutation; core works without adapter.
 
@@ -416,11 +416,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 31.01 Implement snapshots and prompt models.
-- [ ] 31.02 World/screen UI and action menu.
-- [ ] 31.03 Localization and progress.
-- [ ] 31.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 31.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 31.01 Implement snapshots and prompt models.
+- [x] 31.02 World/screen UI and action menu.
+- [x] 31.03 Localization and progress.
+- [x] 31.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 31.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Removing UI changes no interaction outcome.
 
@@ -429,11 +429,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 32.01 Implement observer-scoped highlighting.
-- [ ] 32.02 Restore visuals.
-- [ ] 32.03 Route optional audio feedback.
-- [ ] 32.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 32.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 32.01 Implement observer-scoped highlighting.
+- [x] 32.02 Restore visuals.
+- [x] 32.03 Route optional audio feedback.
+- [x] 32.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 32.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Multiple observers and freed targets clean up safely.
 
@@ -442,11 +442,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 33.01 Implement bounded grab/carry constraints.
-- [ ] 33.02 Push/pull/rotate behaviors.
-- [ ] 33.03 Release on terminal paths.
-- [ ] 33.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 33.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 33.01 Implement bounded grab/carry constraints.
+- [x] 33.02 Push/pull/rotate behaviors.
+- [x] 33.03 Release on terminal paths.
+- [x] 33.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 33.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** No lingering constraints or forces after cancellation.
 
@@ -455,16 +455,18 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 34.01 Implement door/drawer/switch/lever/valve state behaviors.
-- [ ] 34.02 Expose host callbacks.
-- [ ] 34.03 Validate limits.
-- [ ] 34.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 34.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 34.01 Implement door/drawer/switch/lever/valve state behaviors.
+- [x] 34.02 Expose host callbacks.
+- [x] 34.03 Validate limits.
+- [x] 34.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 34.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** No AnimationPlayer or animation playback; state remains consistent.
 
 ## Phase 35 — Controller integration module
 **Dependencies:** Phase 34 gate and relevant earlier contracts.
+
+**Status:** Blocked for concrete controller integration. No target controller addon, source, or public API is present in this project. Keep the Phase 28 fake bridge, do not invent compatibility, and continue only with independent later modules under the execution protocol exception. Release must disclose the excluded controller integration.
 
 **Implementation tasks**
 
@@ -479,13 +481,15 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 ## Phase 36 — Cooperative module
 **Dependencies:** Phase 35 gate and relevant earlier contracts.
 
+**Dependency exception:** Phase 35 concrete controller integration remains blocked as recorded in `docs/verification/phase-35.md`. Cooperative coordination is independent of controller APIs and proceeds under the roadmap execution protocol exception.
+
 **Implementation tasks**
 
-- [ ] 36.01 Implement quorum/readiness.
-- [ ] 36.02 Shared session and participant loss policy.
-- [ ] 36.03 Timeout and cleanup.
-- [ ] 36.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 36.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 36.01 Implement quorum/readiness.
+- [x] 36.02 Shared session and participant loss policy.
+- [x] 36.03 Timeout and cleanup.
+- [x] 36.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 36.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Missing participant prevents commit; all tokens released.
 
@@ -494,11 +498,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 37.01 Implement plugin registration and teardown.
-- [ ] 37.02 Expose node/resource creation.
-- [ ] 37.03 Isolate editor imports.
-- [ ] 37.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 37.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 37.01 Implement plugin registration and teardown.
+- [x] 37.02 Expose node/resource creation.
+- [x] 37.03 Isolate editor imports.
+- [x] 37.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 37.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Enable/disable cleanly; runtime export imports no editor code.
 
@@ -507,11 +511,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 38.01 Expose definitions and point settings.
-- [ ] 38.02 Visualize ranges and directions.
-- [ ] 38.03 Support undo/redo.
-- [ ] 38.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 38.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 38.01 Expose definitions and point settings.
+- [x] 38.02 Visualize ranges and directions.
+- [x] 38.03 Support undo/redo.
+- [x] 38.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 38.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Edits persist and undo correctly; invalid configs warn.
 
@@ -520,11 +524,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 39.01 Implement scene validation.
-- [ ] 39.02 Create interactable from existing scene.
-- [ ] 39.03 Report actionable errors.
-- [ ] 39.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 39.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 39.01 Implement scene validation.
+- [x] 39.02 Create interactable from existing scene.
+- [x] 39.03 Report actionable errors.
+- [x] 39.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 39.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** No destructive scene edits; validation identifies fixture faults.
 
@@ -533,11 +537,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 40.01 Expose candidate scores and failed conditions.
-- [ ] 40.02 Session/ownership inspection.
-- [ ] 40.03 Opt-in logging.
-- [ ] 40.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 40.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 40.01 Expose candidate scores and failed conditions.
+- [x] 40.02 Session/ownership inspection.
+- [x] 40.03 Opt-in logging.
+- [x] 40.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 40.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Debug disabled has no behavioral effect; no log spam.
 
@@ -546,11 +550,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 41.01 Build independent first/third-person fixtures.
-- [ ] 41.02 Demonstrate manual and NPC requests.
-- [ ] 41.03 Use external controller only through bridge.
-- [ ] 41.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 41.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 41.01 Build independent first/third-person fixtures.
+- [x] 41.02 Demonstrate manual and NPC requests.
+- [x] 41.03 Use external controller only through bridge.
+- [x] 41.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 41.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Demo assets never required by core; no AIS character animation implementation.
 
@@ -559,11 +563,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 42.01 Create door/container/switch/terminal/pickup/vehicle fixtures.
-- [ ] 42.02 Timed and continuous actions.
-- [ ] 42.03 Cooperative examples.
-- [ ] 42.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 42.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 42.01 Create door/container/switch/terminal/pickup/vehicle fixtures.
+- [x] 42.02 Timed and continuous actions.
+- [x] 42.03 Cooperative examples.
+- [x] 42.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 42.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Every example has reproducible setup and expected result.
 
@@ -572,11 +576,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 43.01 Create 10k idle/20k point fixtures.
-- [ ] 43.02 Test 100 interactors and sessions.
-- [ ] 43.03 Record candidate load and hardware.
-- [ ] 43.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 43.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 43.01 Create 10k idle/20k point fixtures.
+- [x] 43.02 Test 100 interactors and sessions.
+- [x] 43.03 Record candidate load and hardware.
+- [x] 43.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 43.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Repeatable measurements with frame/physics percentiles and memory.
 
@@ -585,11 +589,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 44.01 Profile hotspots.
-- [ ] 44.02 Reduce allocations and idle processing.
-- [ ] 44.03 Compare baseline and regression tests.
-- [ ] 44.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 44.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 44.01 Profile hotspots.
+- [x] 44.02 Reduce allocations and idle processing.
+- [x] 44.03 Compare baseline and regression tests.
+- [x] 44.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 44.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Measured improvement or documented no-change; semantics preserved.
 
@@ -598,11 +602,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 45.01 Fuzz malformed requests and scene removal.
-- [ ] 45.02 Test save migration and callbacks.
-- [ ] 45.03 Verify cleanup and export.
-- [ ] 45.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 45.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 45.01 Fuzz malformed requests and scene removal.
+- [x] 45.02 Test save migration and callbacks.
+- [x] 45.03 Verify cleanup and export.
+- [x] 45.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 45.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** No known blocking lifecycle or ownership defects.
 
@@ -611,11 +615,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 46.01 Implement optional server authority adapter.
-- [ ] 46.02 Stable ID replication and sequence/dedup.
-- [ ] 46.03 Disconnect handling.
-- [ ] 46.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 46.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 46.01 Implement optional server authority adapter.
+- [x] 46.02 Stable ID replication and sequence/dedup.
+- [x] 46.03 Disconnect handling.
+- [x] 46.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 46.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Clients cannot authorize effects; local mode unaffected.
 
@@ -624,11 +628,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 47.01 Test concurrent requests, latency and reordered messages.
-- [ ] 47.02 Disconnect/reconnect.
-- [ ] 47.03 Reject forged intents.
-- [ ] 47.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 47.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 47.01 Test concurrent requests, latency and reordered messages.
+- [x] 47.02 Disconnect/reconnect.
+- [x] 47.03 Reject forged intents.
+- [x] 47.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 47.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Exactly-once authoritative commit and cleanup demonstrated.
 
@@ -637,11 +641,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 48.01 Audit public names and typed signatures.
-- [ ] 48.02 Document migration/version policy.
-- [ ] 48.03 Remove accidental public internals.
-- [ ] 48.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 48.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 48.01 Audit public names and typed signatures.
+- [x] 48.02 Document migration/version policy.
+- [x] 48.03 Remove accidental public internals.
+- [x] 48.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 48.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Public API contract tests pass; breaking changes documented.
 
@@ -650,11 +654,11 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 49.01 Write API reference and integration tutorials.
-- [ ] 49.02 Document bridge setup and examples.
-- [ ] 49.03 Document test commands and limitations.
-- [ ] 49.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 49.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [x] 49.01 Write API reference and integration tutorials.
+- [x] 49.02 Document bridge setup and examples.
+- [x] 49.03 Document test commands and limitations.
+- [x] 49.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 49.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** Fresh reader can install and run without undocumented steps.
 
@@ -663,12 +667,13 @@ Core milestone: phase 29. Optional single-player modules: phases 30–36. Toolin
 
 **Implementation tasks**
 
-- [ ] 50.01 Approve license and engine support.
-- [ ] 50.02 Package addon only.
-- [ ] 50.03 Test clean install and export.
-- [ ] 50.04 Record release evidence.
-- [ ] 50.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
-- [ ] 50.91 Review architectural boundaries, update public contract documentation and record verification evidence.
+- [ ] 50.01 Approve release license. **MIT is proposed; maintainer approval is pending.**
+- [x] 50.01a Confirm engine support: Godot 4.7.2 is pinned and verified.
+- [x] 50.02 Package addon only.
+- [x] 50.03 Test clean install and export.
+- [x] 50.04 Record release evidence.
+- [x] 50.90 Add unit/integration coverage for the listed behavior and failure paths; run relevant regression suite.
+- [x] 50.91 Review architectural boundaries, update public contract documentation and record verification evidence.
 
 **Acceptance gate:** All required gates pass; unresolved optional integrations explicitly excluded.
 

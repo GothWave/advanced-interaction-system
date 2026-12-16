@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  headless:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read pinned Godot version
+        id: godot-version
+        run: echo "version=$(cat GODOT_VERSION)" >> "$GITHUB_OUTPUT"
+
+      - name: Install Godot
+        uses: chickensoft-games/setup-godot@v2
+        with:
+          version: ${{ steps.godot-version.outputs.version }}
+          use-dotnet: false
+
+      - name: Import project headlessly
+        run: godot --headless --editor --path . --quit
+
+      - name: Run headless tests
+        run: godot --headless --path . --script res://tests/run_tests.gd
+
+      - name: Verify deliberate failure exits nonzero
+        shell: bash
+        run: |
+          set +e
+          godot --headless --path . --script res://tests/run_tests.gd -- --self-test-failure
+          status=$?
+          set -e
+          if [ "$status" -eq 0 ]; then
+            echo "The deliberate failure unexpectedly exited successfully."
+            exit 1
+          fi

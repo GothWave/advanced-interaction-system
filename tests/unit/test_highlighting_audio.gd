@@ -1,0 +1,68 @@
+extends RefCounted
+
+static func run(runner: Object) -> void:
+	var root := Node.new()
+	runner.root.add_child(root)
+	var service := AISHighlightService.new()
+	root.add_child(service)
+	var target := Node3D.new()
+	root.add_child(target)
+	var mesh := MeshInstance3D.new()
+	mesh.mesh = BoxMesh.new()
+	var original := StandardMaterial3D.new()
+	var overlay_one := StandardMaterial3D.new()
+	var overlay_two := StandardMaterial3D.new()
+	mesh.material_overlay = original
+	target.add_child(mesh)
+	var observer_one := Node.new()
+	var observer_two := Node.new()
+	root.add_child(observer_one)
+	root.add_child(observer_two)
+	runner.check(service.set_highlight(&"observer_one", observer_one, target, overlay_one, 1).code == &"OK", "first observer can request target highlighting")
+	runner.check(mesh.material_overlay == overlay_one, "highlight service applies observer overlay")
+	service.set_highlight(&"observer_two", observer_two, target, overlay_two, 2)
+	runner.check(mesh.material_overlay == overlay_two, "higher priority observer controls shared target appearance")
+	service.remove_observer(&"observer_two")
+	runner.check(mesh.material_overlay == overlay_one, "removing one observer preserves other highlight requests")
+	observer_one.free()
+	runner.check(mesh.material_overlay == original, "observer deletion restores the exact original material overlay")
+	runner.check(service.set_highlight(&"observer_two", observer_two, target, overlay_two).code == &"OK", "observer remains usable after independent cleanup")
+	service.remove_highlight(&"observer_two", target)
+	runner.check(mesh.material_overlay == original, "removing final request restores original visuals")
+	var freed_target := Node3D.new()
+	root.add_child(freed_target)
+	freed_target.add_child(MeshInstance3D.new())
+	service.set_highlight(&"freed_target_observer", observer_two, freed_target, overlay_one)
+	freed_target.queue_free()
+	await runner.process_frame
+	var replacement_target := Node3D.new()
+	root.add_child(replacement_target)
+	runner.check(service.set_highlight(&"freed_target_observer", observer_two, replacement_target, overlay_two).code == &"OK", "freed target cleanup releases observer tracking")
+	service.remove_observer(&"freed_target_observer")
+	var audio := AISInteractionAudioRouter.new()
+	root.add_child(audio)
+	var sound := AudioStreamWAV.new()
+	audio.event_streams = {&"session_started": sound, &"session_cancelled": sound}
+	var played: Array[StringName] = []
+	audio.audio_requested.connect(func(event_id: StringName, _stream: AudioStream) -> void: played.append(event_id))
+	runner.check(audio.route_event(&"session_started").code == &"OK" and played == [&"session_started"], "audio router routes configured optional feedback")
+	runner.check(audio.route_event(&"missing").code == &"NOT_FOUND" and audio.route_event(&"").code == &"INVALID_ARGUMENT", "audio router reports missing and malformed events")
+	var manager := AISInteractionSessionManager.new()
+	root.add_child(manager)
+	audio.set_session_manager(manager)
+	var actor := AISInteractorComponent.new()
+	var interactable := AISInteractableComponent.new()
+	root.add_child(actor)
+	root.add_child(interactable)
+	var definition := AISInteractionDefinition.new()
+	definition.action_id = &"audio.session"
+	definition.label = "Audio session"
+	definition.mode = AISInteractionTypes.InteractionMode.SESSION
+	var binding := AISActionBinding.new()
+	binding.binding_id = &"audio_session"
+	binding.definition = definition
+	interactable.register_binding(binding)
+	var started := manager.start_session(AISInteractionContext.create(&"audio_session_req", actor, interactable, binding))
+	manager.cancel_session(started.session_id)
+	runner.check(played == [&"session_started", &"session_started", &"session_cancelled"], "audio router observes session lifecycle and routes optional sounds")
+	root.free()
